@@ -1,0 +1,15 @@
+{
+  "min_friends": 10,
+  "min_followers": 5,
+  "spam_threshold": 3,
+  "auto_block": true,
+  "delete_conversations": true,
+  "check_interval": 10,
+  "suspicious_keywords": [
+    "заработок",
+    "казино",
+    "ставки",
+    "бесплатно",
+    "розыгрыш"
+  ]
+}
